@@ -7,7 +7,7 @@ A notebook for consistency checks and ring surveys is included.
 
 ## Dependencies
 
-- Python 3.14.10
+- python 3.14.10
 - xtrack 0.119.4
 - xpart 0.23.25
 - xobjects 0.8.0
