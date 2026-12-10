@@ -15,3 +15,4 @@ A notebook for consistency checks between the two lattices is provided.
 - xdeps 0.11.2
 - numpy 2.5.5
 - matplotlib 3.11.2 (for the notebook only)
+- ipympl 0.10.0 (for the notebook only, needed by %matplotlib widget)
